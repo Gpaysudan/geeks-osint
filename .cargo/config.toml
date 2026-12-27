@@ -1,0 +1,10 @@
+[build]
+# Optional target aliases for cross-compilation:
+# cargo build --target x86_64-pc-windows-gnu
+# cargo build --target x86_64-unknown-linux-gnu
+# cargo build --target aarch64-apple-darwin
+# cargo build --target aarch64-linux-android
+
+[target.aarch64-linux-android]
+# Configure NDK linker if cross-compiling from desktop:
+# linker = "aarch64-linux-android30-clang"

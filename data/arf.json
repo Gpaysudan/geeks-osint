@@ -1,0 +1,262 @@
+{
+  "name": "OSINT Framework",
+  "type": "folder",
+  "children": [
+    {
+      "name": "Username",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Username Search Engines",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Sherlock (T)",
+              "type": "url",
+              "url": "https://github.com/sherlock-project/sherlock",
+              "description": "Hunt down social media accounts by username across social networks.",
+              "status": "active",
+              "pricing": "free",
+              "bestFor": "Cross-platform username enumeration",
+              "input": "Username",
+              "output": "List of matching profile URLs",
+              "opsec": "low",
+              "opsecNote": "Direct requests from your IP; use VPN/Tor if needed.",
+              "localInstall": "pip install sherlock-project",
+              "registration": false
+            },
+            {
+              "name": "Maigret (T)",
+              "type": "url",
+              "url": "https://github.com/soxoj/maigret",
+              "description": "Collect a dossier on a person by username from thousands of sites.",
+              "status": "active",
+              "pricing": "free",
+              "bestFor": "Deep username reconnaissance & HTML/PDF reports",
+              "input": "Username",
+              "output": "Dossier report (HTML/PDF/JSON)",
+              "opsec": "medium",
+              "opsecNote": "High request volume may trigger rate limits.",
+              "localInstall": "pip install maigret",
+              "registration": false
+            },
+            {
+              "name": "WhatsMyName",
+              "type": "url",
+              "url": "https://whatsmyname.app/",
+              "description": "Fast web-based username enumeration across hundreds of sites.",
+              "status": "active",
+              "pricing": "free",
+              "bestFor": "Quick browser-based checks",
+              "input": "Username",
+              "output": "Profile links & status codes",
+              "opsec": "medium",
+              "registration": false
+            },
+            {
+              "name": "Namechk",
+              "type": "url",
+              "url": "https://namechk.com/",
+              "description": "Check username and domain availability across platforms.",
+              "status": "active",
+              "pricing": "freemium",
+              "registration": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Email Address",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Email Search & Verification",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Holehe (T)",
+              "type": "url",
+              "url": "https://github.com/megadose/holehe",
+              "description": "Check if an email is attached to an account on sites like Twitter, Instagram, etc.",
+              "status": "active",
+              "pricing": "free",
+              "bestFor": "Account existence checks via password reset flows",
+              "input": "Email address",
+              "output": "List of registered services",
+              "opsec": "high",
+              "opsecNote": "Some endpoints may trigger password-reset emails in older modules; verify before running.",
+              "localInstall": "pip install holehe",
+              "registration": false
+            },
+            {
+              "name": "Hunter.io (R)",
+              "type": "url",
+              "url": "https://hunter.io/",
+              "description": "Find and verify professional email addresses associated with a domain.",
+              "status": "active",
+              "pricing": "freemium",
+              "registration": true
+            },
+            {
+              "name": "Have I Been Pwned",
+              "type": "url",
+              "url": "https://haveibeenpwned.com/",
+              "description": "Check if an email or phone is in a known data breach.",
+              "status": "active",
+              "pricing": "free",
+              "input": "Email / Phone",
+              "output": "List of breaches",
+              "registration": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Domain Name",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Whois & DNS",
+          "type": "folder",
+          "children": [
+            {
+              "name": "crt.sh",
+              "type": "url",
+              "url": "https://crt.sh/",
+              "description": "Certificate Transparency log search for discovering subdomains.",
+              "status": "active",
+              "pricing": "free",
+              "input": "Domain",
+              "output": "Subdomains & SSL certificates",
+              "opsec": "passive",
+              "registration": false
+            },
+            {
+              "name": "Shodan (R)",
+              "type": "url",
+              "url": "https://www.shodan.io/",
+              "description": "Search engine for Internet-connected devices and open ports.",
+              "status": "active",
+              "pricing": "freemium",
+              "input": "IP / Domain / Query",
+              "output": "Open ports, banners, vulnerabilities",
+              "registration": true
+            },
+            {
+              "name": "Sublist3r (T)",
+              "type": "url",
+              "url": "https://github.com/aboul3la/Sublist3r",
+              "description": "Fast subdomains enumeration tool for penetration testers.",
+              "status": "active",
+              "pricing": "free",
+              "localInstall": "pip install sublist3r",
+              "registration": false
+            }
+          ]
+        },
+        {
+          "name": "Google Dorks",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Exposed Config Files (D)",
+              "type": "url",
+              "url": "https://www.google.com/search?q=ext:env+OR+ext:yml+OR+ext:conf",
+              "description": "Search for potentially exposed configuration files.",
+              "status": "active",
+              "pricing": "free",
+              "googleDork": "site:example.com (ext:env OR ext:yml OR ext:conf)",
+              "registration": false
+            },
+            {
+              "name": "Exploit-DB GHDB (D)",
+              "type": "url",
+              "url": "https://www.exploit-db.com/google-hacking-database",
+              "description": "Google Hacking Database containing curated dorks.",
+              "status": "active",
+              "pricing": "free",
+              "googleDork": "intitle:\"index of\" \"parent directory\"",
+              "registration": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IP Address",
+      "type": "folder",
+      "children": [
+        {
+          "name": "GreyNoise (R)",
+          "type": "url",
+          "url": "https://viz.greynoise.io/",
+          "description": "Analyze internet background noise and identify mass scanners.",
+          "status": "active",
+          "pricing": "freemium",
+          "registration": true
+        },
+        {
+          "name": "VirusTotal (R)",
+          "type": "url",
+          "url": "https://www.virustotal.com/",
+          "description": "Analyze suspicious files, domains, IPs and URLs for malware.",
+          "status": "active",
+          "pricing": "freemium",
+          "registration": true
+        }
+      ]
+    },
+    {
+      "name": "Images / Videos / Docs",
+      "type": "folder",
+      "children": [
+        {
+          "name": "ExifTool (T)",
+          "type": "url",
+          "url": "https://exiftool.org/",
+          "description": "Read, write and edit meta information in a wide variety of files.",
+          "status": "active",
+          "pricing": "free",
+          "localInstall": "apt install libimage-exiftool-perl",
+          "registration": false
+        },
+        {
+          "name": "TinEye",
+          "type": "url",
+          "url": "https://tineye.com/",
+          "description": "Reverse image search engine.",
+          "status": "active",
+          "pricing": "free",
+          "registration": false
+        }
+      ]
+    },
+    {
+      "name": "Tools & Distributions",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Maltego (M)",
+          "type": "url",
+          "url": "https://www.maltego.com/",
+          "description": "Link analysis and data mining tool for OSINT investigations.",
+          "status": "active",
+          "pricing": "freemium",
+          "registration": true
+        },
+        {
+          "name": "theHarvester (T)",
+          "type": "url",
+          "url": "https://github.com/laramies/theHarvester",
+          "description": "Gather emails, subdomains, hosts, employee names, and open ports.",
+          "status": "active",
+          "pricing": "free",
+          "localInstall": "pip install theHarvester",
+          "registration": false
+        }
+      ]
+    }
+  ]
+}
